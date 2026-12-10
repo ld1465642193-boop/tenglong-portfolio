@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>露得清维A醇晚霜 KV 提案（A/B 双方案） | 李腾龙</title>
+<title>露得清维A醇晚霜 KV 设计提案 | 李腾龙 · S'YOUNG A222806</title>
 <style>
   :root {
     --bg: #FFFFFF;
@@ -28,14 +28,9 @@
   }
 
   /* Nav */
-  .nav {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background: #000000;
-  }
+  .nav { position: sticky; top: 0; z-index: 100; background: #000000; }
   .nav-inner {
-    max-width: 1180px;
+    max-width: 1200px;
     margin: 0 auto;
     height: 60px;
     padding: 0 28px;
@@ -43,303 +38,192 @@
     align-items: center;
     justify-content: space-between;
   }
-  .nav-brand {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-  }
+  .nav-brand { display: flex; align-items: center; gap: 14px; }
   .nav-brand img { height: 22px; display: block; }
   .nav-sep { width: 1px; height: 14px; background: rgba(255,255,255,0.22); }
-  .nav-sub { color: #CBD5E1; font-size: 12.5px; }
-  .nav-links {
-    display: flex;
-    align-items: center;
-    gap: 26px;
-    list-style: none;
-  }
-  .nav-links a {
-    color: #CBD5E1;
-    text-decoration: none;
-    font-size: 13px;
-    transition: color 0.18s ease;
-  }
+  .nav-sub { color: #CBD5E1; font-size: 12.5px; letter-spacing: 0.04em; }
+  .nav-links { display: flex; align-items: center; gap: 24px; list-style: none; }
+  .nav-links a { color: #CBD5E1; text-decoration: none; font-size: 13px; transition: color 0.18s ease; }
   .nav-links a:hover, .nav-links a.active { color: #FFFFFF; }
   .scroll-bar {
-    position: fixed;
-    top: 60px;
-    left: 0;
-    height: 2px;
-    width: 0%;
-    background: var(--blue);
-    z-index: 101;
-    transition: width 0.08s linear;
+    position: fixed; top: 60px; left: 0; height: 2px; width: 0%;
+    background: var(--blue); z-index: 101; transition: width 0.08s linear;
   }
 
-  .container { max-width: 1180px; margin: 0 auto; padding: 0 28px; }
-  section { padding: 80px 0; border-bottom: 1px solid var(--line); }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 28px; }
+  section { padding: 84px 0; border-bottom: 1px solid var(--line); }
   section.soft { background: var(--soft); }
 
-  /* Subtle Reveal */
   .reveal {
-    opacity: 0;
-    transform: translateY(14px);
+    opacity: 0; transform: translateY(14px);
     transition: opacity 0.55s cubic-bezier(0.22, 1, 0.36, 1), transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
   }
   .reveal.in { opacity: 1; transform: translateY(0); }
 
-  /* 01 Hero / HR Overview */
+  .sec-head {
+    display: flex; align-items: flex-end; justify-content: space-between;
+    gap: 28px; margin-bottom: 36px;
+  }
+  .kicker { font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: var(--blue); margin-bottom: 6px; }
+  .sec-title { font-size: 32px; font-weight: 700; line-height: 1.22; }
+  .sec-sub { font-size: 15px; color: var(--ink-3); max-width: 500px; text-align: right; }
+
+  /* 01 Cover */
   .hero { padding: 64px 0 80px; }
-  .hero-grid {
-    display: grid;
-    grid-template-columns: 0.92fr 1.08fr;
-    gap: 52px;
-    align-items: center;
+  .hero-grid { display: grid; grid-template-columns: 0.92fr 1.08fr; gap: 52px; align-items: center; }
+  .p1-kicker {
+    display: inline-flex; align-items: center; gap: 10px;
+    font-size: 13px; font-weight: 700; letter-spacing: 0.14em; color: var(--blue); margin-bottom: 18px;
   }
-  .badge {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 600;
-    color: var(--blue);
-    background: var(--blue-tint);
-    padding: 4px 12px;
-    margin-bottom: 18px;
-  }
-  .hero h1 {
-    font-size: 38px;
-    font-weight: 700;
-    line-height: 1.24;
-    margin-bottom: 18px;
-    letter-spacing: -0.01em;
-  }
-  .lead {
-    font-size: 15.5px;
-    color: var(--ink-2);
-    margin-bottom: 26px;
-  }
-  .checks {
-    border-top: 1px solid var(--line);
-    padding-top: 18px;
-    display: flex;
-    flex-direction: column;
-    gap: 10px;
-    margin-bottom: 26px;
-  }
-  .checks div {
-    font-size: 14px;
-    color: var(--ink-2);
-    display: flex;
-    gap: 10px;
-  }
-  .checks .ok { color: var(--blue); font-weight: 700; }
-  .actions {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-    margin-bottom: 28px;
-  }
+  .p1-kicker::before { content: ""; width: 22px; height: 2px; background: var(--blue); }
+  .hero h1 { font-size: 42px; font-weight: 700; line-height: 1.22; letter-spacing: -0.02em; margin-bottom: 18px; }
+  .hero h1 span { color: var(--blue); }
+  .hero-lead { font-size: 16px; color: var(--ink-2); margin-bottom: 24px; line-height: 1.8; }
+  .spec-box { border: 1px solid var(--line); background: var(--soft); padding: 20px 24px; margin-bottom: 24px; }
+  .spec-list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 10px 18px; font-size: 14px; color: var(--ink-2); }
+  .spec-list li strong { color: var(--ink); }
+  .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
   .btn-pdf {
-    display: inline-flex;
-    align-items: center;
-    padding: 10px 18px;
-    background: var(--blue);
-    color: #fff;
-    text-decoration: none;
-    font-size: 13.5px;
-    font-weight: 500;
+    display: inline-flex; align-items: center; padding: 11px 20px;
+    background: var(--blue); color: #fff; text-decoration: none; font-size: 14px; font-weight: 500;
     transition: background 0.18s ease;
   }
   .btn-pdf:hover { background: var(--blue-deep); }
   .btn-ghost {
-    display: inline-flex;
-    align-items: center;
-    padding: 10px 18px;
-    border: 1px solid var(--line-strong);
-    color: var(--ink-2);
-    text-decoration: none;
-    font-size: 13.5px;
-    transition: border-color 0.18s ease;
+    display: inline-flex; align-items: center; padding: 11px 20px;
+    border: 1px solid var(--line-strong); color: var(--ink-2); text-decoration: none; font-size: 14px;
   }
   .btn-ghost:hover { border-color: var(--ink); color: var(--ink); }
-  .meta {
-    border-top: 1px solid var(--line);
-    padding-top: 18px;
-    display: flex;
-    gap: 32px;
-    font-size: 12.5px;
-    color: var(--ink-3);
+  .p1-meta {
+    border-top: 1px solid var(--line); padding-top: 18px;
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; font-size: 13px; color: var(--ink-3);
   }
-  .meta strong { display: block; color: var(--ink); font-size: 14px; margin-top: 2px; }
+  .p1-meta strong { display: block; font-size: 14.5px; color: var(--ink); margin-top: 2px; }
 
-  .dual-kv {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 20px;
-  }
+  .dual-kv { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
   .kv-card {
-    background: var(--soft);
-    border: 1px solid var(--line);
-    padding: 14px;
-    text-align: center;
-    cursor: zoom-in;
-    transition: transform 0.22s ease, box-shadow 0.22s ease;
+    background: var(--soft); border: 1px solid var(--line); padding: 14px; text-align: center;
+    cursor: zoom-in; transition: transform 0.22s ease, box-shadow 0.22s ease;
   }
-  .kv-card.b { border-color: var(--blue); background: #FAFDFE; }
-  .kv-card:hover {
-    transform: translateY(-3px);
-    box-shadow: 0 18px 40px rgba(11,18,32,0.08);
-  }
-  .kv-card img { width: 100%; height: auto; display: block; }
-  .kv-card span {
-    display: block;
-    margin-top: 10px;
-    font-size: 13px;
-    font-weight: 600;
-  }
+  .kv-card.b { background: #FAFDFE; border-color: var(--blue); }
+  .kv-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px rgba(11,18,32,0.08); }
+  .kv-card img { width: 100%; display: block; }
+  .kv-card span { display: block; margin-top: 10px; font-size: 13.5px; font-weight: 600; }
   .kv-card.b span { color: var(--blue); }
 
-  /* 02 Why A & B */
-  .sec-title { font-size: 30px; font-weight: 700; margin-bottom: 8px; }
-  .sec-sub { font-size: 15px; color: var(--ink-3); margin-bottom: 36px; }
-  .plans-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
-  }
-  .plan-box {
-    background: #fff;
-    border: 1px solid var(--line);
-    padding: 26px;
-    display: grid;
-    grid-template-columns: 220px 1fr;
-    gap: 24px;
-    align-items: center;
-  }
-  .plan-box.b { border-color: var(--blue); }
-  .plan-box img {
-    width: 100%;
-    cursor: zoom-in;
-    box-shadow: 0 10px 26px rgba(11,18,32,0.08);
-  }
-  .plan-pill {
-    display: inline-block;
-    font-size: 12px;
-    font-weight: 700;
-    padding: 3px 10px;
-    background: #E2E8F0;
-    color: var(--ink-2);
-    margin-bottom: 12px;
-  }
-  .plan-box.b .plan-pill { background: var(--blue); color: #fff; }
-  .plan-box h3 { font-size: 19px; margin-bottom: 12px; line-height: 1.35; }
-  .plan-box p { font-size: 14.5px; color: var(--ink-2); margin-bottom: 12px; line-height: 1.8; }
+  /* 02 Research */
+  .p2-grid { display: grid; grid-template-columns: 0.96fr 1.04fr; gap: 28px; }
+  .col-left { display: flex; flex-direction: column; gap: 20px; }
+  .card { border: 1px solid var(--line); background: #fff; padding: 26px 28px; }
+  .card-tag { font-size: 12px; font-weight: 700; letter-spacing: 0.1em; color: var(--blue); margin-bottom: 10px; }
+  .card h3 { font-size: 20px; margin-bottom: 12px; }
+  .card p { font-size: 15px; color: var(--ink-2); line-height: 1.78; }
+  .pillar-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 16px; }
+  .pillar { background: var(--soft); border: 1px solid var(--line); padding: 14px; }
+  .pillar strong { display: block; font-size: 14.5px; margin-bottom: 4px; }
+  .pillar span { font-size: 13px; color: var(--ink-3); line-height: 1.5; display: block; }
 
-  /* 03 Process & 100% Detail */
-  .proc-grid {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    gap: 36px;
-    align-items: center;
-  }
-  .cuts { display: flex; flex-direction: column; gap: 16px; }
-  .cut {
-    border: 1px solid var(--line);
-    background: #fff;
-    padding: 22px 24px;
-  }
-  .cut strong { display: block; font-size: 16px; margin-bottom: 6px; }
-  .cut p { font-size: 14.5px; color: var(--ink-2); }
-  .crops {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 16px;
-  }
-  .crop {
-    border: 1px solid var(--line);
-    background: var(--soft);
-    padding: 12px;
-    cursor: zoom-in;
-  }
-  .crop img {
-    width: 100%;
-    height: 360px;
-    object-fit: cover;
-    display: block;
-    margin-bottom: 8px;
-  }
-  .crop span { font-size: 12.5px; font-weight: 600; color: var(--ink-2); }
+  .swatches { display: flex; height: 112px; border: 1px solid var(--line); margin-top: 14px; overflow: hidden; }
+  .sw-col { display: flex; flex-direction: column; justify-content: space-between; padding: 12px 14px; font-size: 13px; }
+  .sw-col strong { display: block; font-size: 13.5px; }
+  .sw-col span { font-size: 11.5px; font-family: Consolas, monospace; opacity: 0.85; }
+  .sw-pct { font-size: 18px; font-weight: 700; }
 
-  /* 04 AI Boundary */
-  .ai-grid {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 32px;
+  .ref-panel {
+    border: 1px solid var(--line); background: #fff; padding: 26px 28px;
+    display: flex; flex-direction: column; justify-content: space-between;
   }
-  .ai-panel {
-    background: #fff;
-    border: 1px solid var(--line);
-    padding: 32px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  .ref-imgs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin: 16px 0; }
+  .ref-slot {
+    background: var(--soft); border: 1px solid var(--line); padding: 10px;
+    display: flex; flex-direction: column; align-items: center; justify-content: space-between; cursor: zoom-in;
   }
-  .ai-panel h3 { font-size: 20px; margin-bottom: 14px; }
-  .ai-panel p { font-size: 15px; color: var(--ink-2); margin-bottom: 14px; line-height: 1.85; }
-  .cols {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 14px;
-    margin-top: 12px;
-  }
-  .col-box {
-    background: var(--soft);
-    padding: 16px 18px;
-    border-top: 2px solid var(--ink-3);
-  }
-  .col-box.human { background: var(--blue-tint); border-top-color: var(--blue); }
-  .col-box strong { display: block; font-size: 13.5px; margin-bottom: 6px; }
-  .col-box li { font-size: 13px; color: var(--ink-2); margin-left: 16px; line-height: 1.75; }
+  .ref-slot img { height: 240px; width: auto; max-width: 100%; object-fit: contain; margin-bottom: 8px; }
+  .ref-slot span { font-size: 13px; font-weight: 600; color: var(--ink-2); }
+  .extract-list { display: flex; flex-direction: column; gap: 10px; font-size: 14.5px; color: var(--ink-2); }
 
-  .closing {
-    background: var(--ink);
-    color: #fff;
-    padding: 40px 36px;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
+  /* 03 Strategy */
+  .p3-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+  .plan-card {
+    border: 1px solid var(--line); background: var(--soft); padding: 24px;
+    display: grid; grid-template-columns: 230px 1fr; gap: 24px; align-items: center;
   }
-  .closing h3 { font-size: 26px; line-height: 1.4; margin-bottom: 16px; }
-  .closing p { font-size: 14.5px; color: #CBD5E1; line-height: 1.85; }
+  .plan-card.b { background: #FAFDFE; border-color: var(--blue); }
+  .plan-card img { width: 100%; cursor: zoom-in; box-shadow: 0 12px 30px rgba(11,18,32,0.08); }
+  .plan-badge {
+    display: inline-block; font-size: 12px; font-weight: 700; padding: 4px 12px;
+    background: #E2E8F0; color: var(--ink-2); margin-bottom: 12px;
+  }
+  .plan-card.b .plan-badge { background: var(--blue); color: #fff; }
+  .plan-copy h3 { font-size: 20px; margin-bottom: 14px; line-height: 1.35; }
+  .plan-copy ul { list-style: none; display: flex; flex-direction: column; gap: 14px; }
+  .plan-copy li {
+    font-size: 15px; line-height: 1.72; color: var(--ink-2);
+    padding-left: 14px; border-left: 2.5px solid var(--line-strong);
+  }
+  .plan-card.b .plan-copy li { border-left-color: var(--blue); }
+
+  /* 04 Craft */
+  .p4-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; }
+  .craft-list { display: flex; flex-direction: column; gap: 18px; }
+  .craft-card { border: 1px solid var(--line); background: #fff; padding: 24px 28px; }
+  .craft-card h3 { font-size: 18px; margin-bottom: 8px; }
+  .craft-card p { font-size: 15px; color: var(--ink-2); line-height: 1.75; }
+  .crops-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .crop-card { border: 1px solid var(--line); background: #fff; padding: 14px; cursor: zoom-in; }
+  .crop-card img { width: 100%; height: 390px; object-fit: cover; display: block; margin-bottom: 10px; }
+  .crop-card strong { display: block; font-size: 14px; }
+  .crop-card span { font-size: 12.5px; color: var(--ink-3); }
+
+  /* 05 AI */
+  .wf-wrap { overflow-x: auto; border: 1px solid var(--line); background: #fff; }
+  table.wf { width: 100%; border-collapse: collapse; font-size: 15px; }
+  table.wf th { background: var(--ink); color: #fff; text-align: left; padding: 16px 22px; }
+  table.wf td { padding: 18px 22px; border-bottom: 1px solid var(--line); color: var(--ink-2); line-height: 1.72; }
+  table.wf tr:nth-child(even) td { background: #FAFBFD; }
+  table.wf td:first-child { font-weight: 700; color: var(--ink); width: 22%; }
+
+  /* 06 Storefront & Closing */
+  .p6-grid { display: grid; grid-template-columns: 1.05fr 0.44fr 0.65fr; gap: 24px; }
+  .adv-list { display: flex; flex-direction: column; gap: 16px; }
+  .adv-card { border: 1px solid var(--line); border-left: 4px solid var(--blue); background: #fff; padding: 20px 24px; }
+  .adv-card span { display: inline-block; font-size: 12px; font-weight: 700; color: var(--blue); margin-bottom: 5px; }
+  .adv-card h3 { font-size: 18px; margin-bottom: 6px; }
+  .adv-card p { font-size: 14.5px; color: var(--ink-2); }
+  .store-refs {
+    border: 1px solid var(--line); background: #fff; padding: 16px;
+    display: flex; flex-direction: column; justify-content: space-between; gap: 12px;
+  }
+  .store-refs-title { font-size: 12px; font-weight: 700; color: var(--ink-3); }
+  .store-ref-item { background: var(--soft); border: 1px solid var(--line); padding: 8px; text-align: center; cursor: zoom-in; }
+  .store-ref-item img { height: 210px; width: auto; max-width: 100%; display: block; margin: 0 auto 6px; }
+  .store-ref-item span { font-size: 12px; color: var(--ink-2); font-weight: 600; }
+
+  .closing-box {
+    background: var(--ink); color: #fff; padding: 36px 32px;
+    display: flex; flex-direction: column; justify-content: space-between;
+  }
+  .closing-box .c-tag { font-size: 12px; letter-spacing: 0.14em; color: #9BCBFF; margin-bottom: 12px; }
+  .closing-box h3 { font-size: 26px; line-height: 1.38; margin-bottom: 16px; }
+  .closing-box p { font-size: 14.5px; line-height: 1.8; color: #CBD5E1; margin-bottom: 12px; }
   .closing-meta {
-    border-top: 1px solid rgba(255,255,255,0.15);
-    padding-top: 18px;
-    margin-top: 28px;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-    font-size: 13px;
+    border-top: 1px solid rgba(255,255,255,0.16); padding-top: 18px;
+    display: grid; grid-template-columns: 1fr 1fr; gap: 12px; font-size: 13.5px;
   }
-  .closing-meta label { display: block; font-size: 11px; color: #94A3B8; }
+  .closing-meta label { display: block; font-size: 11.5px; color: #94A3B8; }
 
-  /* Lightbox */
   .lightbox {
-    position: fixed;
-    inset: 0;
-    background: rgba(11,18,32,0.88);
-    display: none;
-    align-items: center;
-    justify-content: center;
-    z-index: 999;
-    padding: 28px;
-    cursor: zoom-out;
+    position: fixed; inset: 0; background: rgba(11,18,32,0.88);
+    display: none; align-items: center; justify-content: center; z-index: 999; padding: 28px; cursor: zoom-out;
   }
   .lightbox.open { display: flex; }
   .lightbox img { max-width: 92vw; max-height: 92vh; background: #fff; }
 
-  @media (max-width: 920px) {
-    .hero-grid, .plans-grid, .plan-box, .proc-grid, .ai-grid, .cols {
-      grid-template-columns: 1fr;
-    }
+  @media (max-width: 960px) {
+    .hero-grid, .p2-grid, .p3-grid, .plan-card, .p4-grid, .p6-grid { grid-template-columns: 1fr; }
     .nav-links { display: none; }
+    .sec-head { flex-direction: column; align-items: flex-start; }
+    .sec-sub { text-align: left; }
   }
 </style>
 </head>
@@ -350,158 +234,319 @@
     <div class="nav-brand">
       <img src="assets/official_logo.png" alt="Neutrogena 露得清">
       <span class="nav-sep"></span>
-      <span class="nav-sub">水羊国际 A222806 · 李腾龙</span>
+      <span class="nav-sub">S'YOUNG · A222806 · 李腾龙</span>
     </div>
     <ul class="nav-links">
-      <li><a href="#overview">交稿与合规</a></li>
-      <li><a href="#plans">A/B 双方案思路</a></li>
-      <li><a href="#process">删减与 PS 精修</a></li>
-      <li><a href="#ai">AI 分工边界</a></li>
+      <li><a href="#cover">双方案呈递</a></li>
+      <li><a href="#research">品牌与参考</a></li>
+      <li><a href="#strategy">视觉引导</a></li>
+      <li><a href="#craft">细节与品控</a></li>
+      <li><a href="#ai">AI 共创</a></li>
+      <li><a href="#storefront">官店优化建议</a></li>
     </ul>
   </div>
 </nav>
 <div class="scroll-bar" id="scrollBar"></div>
 
-<!-- 01 -->
-<section id="overview" class="hero">
+<!-- 01 COVER -->
+<section id="cover" class="hero">
   <div class="container hero-grid">
     <div>
-      <span class="badge">HR 速览 · 10 秒过初筛</span>
-      <h1>这次我交了两版 1200×2400 主图：<br>A 稳落地，B 破记忆点。</h1>
-      <p class="lead">
-        第一版先保住露得清官店干净清爽的日常转化；针对“创意性可以再强一点”的反馈，我补做了第二版，直接把「28天淡纹」做成了可直观感知的物理对比画面。
+      <div class="p1-kicker">S'YOUNG · A222806</div>
+      <h1>露得清维A醇抗皱修护赋活晚霜<br><span>主视觉 KV 设计提案</span></h1>
+      <p class="hero-lead">
+        紧扣科赴（Kenvue）高明度临床护肤调性，以“方案 A 稳妥转化 + 方案 B 叙事破局”双轨呈递，兼顾官方规范落地与大牌创意记忆点。
       </p>
-      <div class="checks">
-        <div><span class="ok">✓</span> 尺寸规格：两版均为严格 1200 × 2400 px（RGB）</div>
-        <div><span class="ok">✓</span> 品牌规范：完整保留顶部黑底 Logo，无私自去底改色</div>
-        <div><span class="ok">✓</span> 文案红线：完整 13 字「露得清维A醇抗皱修护赋活晚霜」，零编造百分比数据</div>
-        <div><span class="ok">✓</span> 产品保真：磨砂银瓶比例与正面 6 行英文印刷逐字对齐原瓶</div>
+      <div class="spec-box">
+        <ul class="spec-list">
+          <li><strong>交付规格</strong>：1200 × 2400 px（1:2）</li>
+          <li><strong>Logo 规范</strong>：完整保留黑底通栏</li>
+          <li><strong>产品全称</strong>：13 字完整无缩写</li>
+          <li><strong>临床数据</strong>：零编造百分比数据</li>
+          <li><strong>瓶身印刷</strong>：6 行英文 100% 锐利</li>
+          <li><strong>双版策略</strong>：分子转化 + 时钟淡纹</li>
+        </ul>
       </div>
       <div class="actions">
-        <a class="btn-pdf" href="李腾龙_露得清维A醇晚霜KV设计提案_水羊国际A222806.pdf" target="_blank">下载 4 页极简 PDF 提案 →</a>
-        <a class="btn-ghost" href="#plans">看 A / B 双方案对比</a>
+        <a class="btn-pdf" href="李腾龙_露得清维A醇晚霜KV设计提案_S_YOUNG_A222806.pdf" target="_blank">下载 6 页完整 PDF 提案 →</a>
+        <a class="btn-ghost" href="#storefront">看露得清官店优化建议</a>
       </div>
-      <div class="meta">
-        <div>应聘岗位<strong>平面设计师（水羊国际 A222806）</strong></div>
+      <div class="p1-meta">
+        <div>应聘公司<strong>S'YOUNG 水羊国际</strong></div>
+        <div>应聘岗位<strong>平面设计师（A222806）</strong></div>
         <div>候选人<strong>李腾龙</strong></div>
-        <div>交付时间<strong>2026 / 12</strong></div>
+        <div>交付日期<strong>2026 / 12</strong></div>
       </div>
     </div>
+
     <div class="dual-kv">
       <div class="kv-card" onclick="openLightbox('assets/plan_a.jpg')">
         <img src="assets/plan_a.jpg" alt="方案 A">
-        <span>方案 A · 官店稳妥转化版（点击放大）</span>
+        <span>方案 A · 官店冰蓝分子转化版（点击放大）</span>
       </div>
       <div class="kv-card b" onclick="openLightbox('assets/plan_b.jpg')">
         <img src="assets/plan_b.jpg" alt="方案 B">
-        <span>方案 B · 晚霜抹平时间表盘版（点击放大）</span>
+        <span>方案 B · 晚霜时间表盘淡纹版（点击放大）</span>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 02 -->
-<section id="plans" class="soft">
+<!-- 02 RESEARCH -->
+<section id="research" class="soft">
   <div class="container">
-    <h2 class="sec-title reveal">为什么交两版：A 保日常转化，B 解决“看见 28 天淡纹”</h2>
-    <p class="sec-sub reveal">给设计负责人的核心判断：不靠堆砌道具凑创意，用最克制的元素把卖点直接画出来。</p>
-    <div class="plans-grid">
-      <div class="plan-box reveal">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">01 / BRAND RESEARCH &amp; VISUAL EXTRACTION</div>
+        <h2 class="sec-title">前期品牌调研、参考筛选与核心元素提取</h2>
+      </div>
+      <p class="sec-sub">先解构“美国 NO.1”与“科学至美”的视觉表达，再剥离无关参考杂音。</p>
+    </div>
+
+    <div class="p2-grid">
+      <div class="col-left">
+        <div class="card reveal">
+          <div class="card-tag">BRAND TRANSLATION · 品牌基因视觉转译</div>
+          <h3>用“临床高明度 + 克制秩序”立住国际大牌感</h3>
+          <p>坚决规避暗黑重金属风与廉价促销堆砌，将品牌三大关键词转译为可执行的视觉规则：</p>
+          <div class="pillar-grid">
+            <div class="pillar"><strong>科学 Science</strong><span>微观光学折射<br>临床极简网格</span></div>
+            <div class="pillar"><strong>专注 Focus</strong><span>大面积纯白留白<br>0.5s 锁死产品</span></div>
+            <div class="pillar"><strong>活力 Vitality</strong><span>清澈冰川蓝光感<br>动态流体介质</span></div>
+          </div>
+        </div>
+
+        <div class="card reveal">
+          <div class="card-tag">CHROMATIC RATIO · 画面色彩面积占比控制</div>
+          <div class="swatches">
+            <div class="sw-col" style="flex:52;background:#FFFFFF;color:#0B1220;border-right:1px solid #E2E8F0;">
+              <div class="sw-pct">52%</div>
+              <div><strong>冷白呼吸区</strong><span>#F8FBFF</span></div>
+            </div>
+            <div class="sw-col" style="flex:26;background:#5BA4F5;color:#FFFFFF;">
+              <div class="sw-pct">26%</div>
+              <div><strong>科研冰川蓝</strong><span>#5BA4F5</span></div>
+            </div>
+            <div class="sw-col" style="flex:15;background:#B8C2CE;color:#0B1220;">
+              <div class="sw-pct">15%</div>
+              <div><strong>拉丝银</strong><span>#B8C2CE</span></div>
+            </div>
+            <div class="sw-col" style="flex:7;background:#000000;color:#FFFFFF;padding:12px 10px;">
+              <div class="sw-pct">7%</div>
+              <div><strong>黑标</strong><span>#000</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="ref-panel reveal">
+        <div>
+          <div class="card-tag">REFERENCE EXTRACTION · 只借骨架，100% 置换冷调资产</div>
+          <h3>官店视觉锚点与标杆构图拆解</h3>
+        </div>
+        <div class="ref-imgs">
+          <div class="ref-slot" onclick="openLightbox('assets/ref_official_1.jpg')"><img src="assets/ref_official_1.jpg" alt="官店1"><span>官店蓝晶分子</span></div>
+          <div class="ref-slot" onclick="openLightbox('assets/ref_official_2.jpg')"><img src="assets/ref_official_2.jpg" alt="官店2"><span>官店冷白膏体</span></div>
+          <div class="ref-slot" onclick="openLightbox('assets/ref_clock.jpg')"><img src="assets/ref_clock.jpg" alt="标杆时钟"><span>时钟淡纹骨架</span></div>
+        </div>
+        <div class="extract-list">
+          <div>• <strong>方案 A 提取</strong>：提炼官店高透冰川蓝光学分子与冷白留白，确保正统转化质感。</div>
+          <div>• <strong>方案 B 提取</strong>：借用时钟年轮骨架，<strong>彻底删掉石膏像与白沙</strong>，置换为细腻冷白晚霜。</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 STRATEGY -->
+<section id="strategy">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">02 / STRATEGIC VISUAL GUIDANCE</div>
+        <h2 class="sec-title">策略性视觉引导：抓大放小，用层级引导阅读</h2>
+      </div>
+      <p class="sec-sub">拒绝文字填鸭——用视觉冲击力吸引停留，用极简排版层级引导阅读。</p>
+    </div>
+
+    <div class="p3-grid">
+      <div class="plan-card reveal">
         <img src="assets/plan_a.jpg" alt="方案A" onclick="openLightbox(this.src)">
-        <div>
-          <span class="plan-pill">方案 A · 保常规转化</span>
-          <h3>贴合官店基因，先把产品立住</h3>
-          <p>这版按露得清官店“冰蓝分子 + 高明度纯白”的视觉习惯来，画面干净、重点一眼能看清，适合放在详情页首屏或日常活动承接。</p>
-          <p>但客观说，单纯的透明分子球偏常规电商做法，如果作为主推概念 KV，记忆钩子还不够强，所以我补了右边的方案 B。</p>
+        <div class="plan-copy">
+          <span class="plan-badge">方案 A · 官店正统转化</span>
+          <h3>微距晶体符号 + 呼吸感排版</h3>
+          <ul>
+            <li><strong>抓大放小</strong>：放大核心卖点「28天淡纹」，13 字全称降级灰度退居次席，阅读动线一目了然。</li>
+            <li><strong>成分符号化</strong>：底部用 01/02/03 与 1px 细竖线极简区隔成分，四周留足冷白呼吸区。</li>
+            <li><strong>官店适配</strong>：纯净冰川蓝分子球与光弧环抱银瓶，稳妥承接日常流量转化。</li>
+          </ul>
         </div>
       </div>
-      <div class="plan-box b reveal">
+
+      <div class="plan-card b reveal">
         <img src="assets/plan_b.jpg" alt="方案B" onclick="openLightbox(this.src)">
-        <div>
-          <span class="plan-pill">方案 B · 强创意记忆点</span>
-          <h3>用银瓶直接“抹平”时间带来的皱纹</h3>
-          <p>我把抽象的「28天淡纹」做成了物理对比：整块冷白晚霜塑成带罗马数字年轮细纹的时钟表盘，露得清银瓶卡在正中。</p>
-          <p>瓶身左侧与它等高的地方，纹路被直接抹成了平整丝滑的冷白晚霜；顶部、底部和右侧保留清晰刻纹——不用文字解释，一眼就能看懂产品把岁月细纹抹平了。</p>
+        <div class="plan-copy">
+          <span class="plan-badge">方案 B · 强叙事概念破局</span>
+          <h3>把“28 天淡纹”画成物理对比</h3>
+          <ul>
+            <li><strong>单核隐喻</strong>：冷白晚霜塑成带罗马数字年轮细纹的时钟表盘，银瓶居中形成物理分界。</li>
+            <li><strong>等高轨迹抹平</strong>：左侧与瓶身等高的区间内，纹路被抹平为丝滑晚霜；其余区域保留清晰刻纹，0.5s 看懂淡纹效果。</li>
+            <li><strong>质地情绪</strong>：兼顾晚霜绵密肤感与欧美高定实验室的克制张力。</li>
+          </ul>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 03 -->
-<section id="process">
+<!-- 04 CRAFT -->
+<section id="craft" class="soft">
   <div class="container">
-    <h2 class="sec-title reveal">过程复盘：我删掉了什么，PS 里自己修了什么</h2>
-    <p class="sec-sub reveal">好不好看往往不取决于加了多少东西，而在于敢不敢把多余的、显脏的元素砍掉。</p>
-    <div class="proc-grid">
-      <div class="cuts">
-        <div class="cut reveal">
-          <strong>1. 砍掉多余道具，只留“单瓶 + 晚霜表盘”两个主角</strong>
-          <p>中间试过加石膏像、加指针水球去硬凑“28天”，但我自己看下来觉得刻意又显杂乱，最后全部拿掉，画面只留产品和冷白晚霜本身。</p>
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">03 / MATERIAL FUSION &amp; BRAND ASSET CONTROL</div>
+        <h2 class="sec-title">100% 细节实证：物理体积感重塑与品牌资产严控</h2>
+      </div>
+      <p class="sec-sub">拒绝“AI 贴纸感”与“AI 瞎编文字”，高光结构与全部印刷文字均由 PS 深度精修落地。</p>
+    </div>
+
+    <div class="p4-grid">
+      <div class="craft-list">
+        <div class="craft-card reveal">
+          <h3>01 / 重绘高光结构，实现材质物理咬合</h3>
+          <p>方案 A 严格将冷蓝环境反光约束在瓶身左右最外缘 8%–10% 窄菲涅尔带；方案 B 强化银瓶与平滑晚霜、同心细纹之间的接触压痕与冷灰蓝投影，消除漂浮贴图感。</p>
         </div>
-        <div class="cut reveal">
-          <strong>2. 把偏暖的膏体和脏影压回露得清冷白冰蓝调</strong>
-          <p>AI 生成的膏体很容易偏黄像奶油，投影也容易发灰发脏。我把背景和膏体暗部统一拉回浅冰川蓝冷调，瓶身环境反光只留左右最外缘一小条，正面保住哑光拉丝银。</p>
+        <div class="craft-card reveal">
+          <h3>02 / 品牌资产与 6 行英文 100% 人工锁死</h3>
+          <p>顶部黑底 Logo 作为构图锚点完整保留；产品坚持以原图高还原度为基准，正面 6 行英文印刷（Neutrogena® / RETINOL...）在 PS 内逐字校验，绝不交由 AI 瞎编。</p>
         </div>
-        <div class="cut reveal">
-          <strong>3. 文字、排版和瓶身 6 行英文印刷全靠 PS 兜底</strong>
-          <p>AI 生图不管文字和字体层级。顶部黑底 Logo、主副标题字重反差、底部成分区隔，以及瓶身小字的锐利度校验，全部在 PS 里手工对齐定稿。</p>
+        <div class="craft-card reveal">
+          <h3>03 / 极简克制的后期图文贴图排版</h3>
+          <p>所有中英文排版均在 PS 后期手工精排，主副标题字重灰度分明；方案 B 底部以极简黑标 01/02/03 锚定成分与国际英文对照。</p>
         </div>
       </div>
-      <div class="crops reveal">
-        <div class="crop" onclick="openLightbox('assets/plan_b_bottle.jpg')">
-          <img src="assets/plan_b_bottle.jpg" alt="方案 B 100% 细节">
-          <span>方案 B 瓶身 100% 细节（点击放大）</span>
+
+      <div class="crops-grid reveal">
+        <div class="crop-card" onclick="openLightbox('assets/plan_b_bottle.jpg')">
+          <img src="assets/plan_b_bottle.jpg" alt="方案B瓶身">
+          <strong>方案 B 瓶身 100% 实拍级细节</strong>
+          <span>6 行英文零畸变 · 膏体冷调物理咬合</span>
         </div>
-        <div class="crop" onclick="openLightbox('assets/plan_a_bottle.jpg')">
-          <img src="assets/plan_a_bottle.jpg" alt="方案 A 100% 细节">
-          <span>方案 A 瓶身 100% 细节（点击放大）</span>
+        <div class="crop-card" onclick="openLightbox('assets/plan_a_bottle.jpg')">
+          <img src="assets/plan_a_bottle.jpg" alt="方案A瓶身">
+          <strong>方案 A 瓶身 100% 实拍级细节</strong>
+          <span>窄菲涅尔冷蓝反光 · 拉丝银铝质感</span>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- 04 -->
-<section id="ai" class="soft">
+<!-- 05 AI -->
+<section id="ai">
   <div class="container">
-    <h2 class="sec-title reveal">AI 协同边界：效率归 AI，判断和品控归人</h2>
-    <p class="sec-sub reveal">工具跑得快，但什么时候该做减法、什么地方不能越线，最终还是设计师说了算。</p>
-    <div class="ai-grid">
-      <div class="ai-panel reveal">
-        <div>
-          <h3>我怎么用 AI 配合这套作业</h3>
-          <p>这两版图是在一天内用“AI 出底图 + PS 精修排版”跑出来的。AI 帮我省掉了传统 C4D 建模和流体渲染的试错时间，让我能快速对比几种不同的创意构图。</p>
-          <p>但 AI 不懂品牌红线，也不管字体层级。整套图真正花精力的地方，在于克制住不乱加特效、死守 6 行英文印刷不糊，以及把信息压到最干净。</p>
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">04 / AI AS A VISUAL CO-CREATION TOOL</div>
+        <h2 class="sec-title">把 AI 作为视觉共创工具：特定肌理生成 + PS 商业精修</h2>
+      </div>
+      <p class="sec-sub">AI 负责高精度特定肌理与特定透视底图探索，设计师主导策略方向、深度合成与商业品控。</p>
+    </div>
+
+    <div class="wf-wrap reveal">
+      <table class="wf">
+        <thead>
+          <tr>
+            <th>共创环节</th>
+            <th>AI 工具覆盖工作</th>
+            <th>设计师主导与 PS 深度落地</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>01 策略调研与解构</td>
+            <td>辅助拆解露得清品牌关键词，快速发散“淡纹”视觉隐喻。</td>
+            <td>确立高明度冷白冰蓝总基调，筛选官店分子与时钟表盘两套骨架。</td>
+          </tr>
+          <tr>
+            <td>02 特定肌理与底图</td>
+            <td>定向生成微观冰川蓝晶体、以及“左平右皱”冷白晚霜时钟表盘。</td>
+            <td>剔除多余水滴、石膏像与偏暖奶油色，确保透视与产品高还原度。</td>
+          </tr>
+          <tr>
+            <td>03 深度合成与重绘</td>
+            <td>提供空间光影分布参照，大幅压缩传统 3D 建模渲染周期。</td>
+            <td>PS 重绘瓶身高光结构与窄菲涅尔反光，实现瓶身与介质物理咬合。</td>
+          </tr>
+          <tr>
+            <td>04 品牌资产终检</td>
+            <td>严禁 AI 生成任何文字与 Logo。</td>
+            <td>全靠 PS 后期贴图与矢量排版，逐字核验 6 行英文与 1200×2400 交付。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- 06 STOREFRONT & CLOSING -->
+<section id="storefront" class="soft">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div>
+        <div class="kicker">05 / STOREFRONT VISUAL OPTIMIZATION</div>
+        <h2 class="sec-title">延伸洞察：对露得清天猫旗舰店现行 KV 的 3 点优化建议</h2>
+      </div>
+      <p class="sec-sub">基于本次实操调研，站在品牌视觉长期提升角度提出 3 条可执行建议。</p>
+    </div>
+
+    <div class="p6-grid">
+      <div class="adv-list">
+        <div class="adv-card reveal">
+          <span>SUGGESTION 01 · 空间尺度</span>
+          <h3>放大微观分子尺度，用景深替代平面贴球</h3>
+          <p>现行官店部分 KV 分子球偏小、分布松散，建议升级为大尺度微距雕塑构图并引入次表面散射景深，首屏停留感会更强。</p>
         </div>
-        <div class="cols">
-          <div class="col-box">
-            <strong>AI 负责提效</strong>
-            <ul>
-              <li>快速试错多种空间构图</li>
-              <li>出 3D 级晚霜与玻璃材质底图</li>
-            </ul>
-          </div>
-          <div class="col-box human">
-            <strong>设计师负责定稿</strong>
-            <ul>
-              <li>删掉多余道具、把控冷调审美</li>
-              <li>PS 精修合成与品牌红线终检</li>
-            </ul>
-          </div>
+        <div class="adv-card reveal">
+          <span>SUGGESTION 02 · 信息降噪</span>
+          <h3>收敛角标与密集数据，留出大牌呼吸区</h3>
+          <p>部分详情页与主图角标过多、底部色块偏重，建议做“抓大放小”的信息减法，用字重层级引导阅读而非堆砌文字。</p>
+        </div>
+        <div class="adv-card reveal">
+          <span>SUGGESTION 03 · 物理融合</span>
+          <h3>补足瓶身外缘环境反光，消除“贴纸感”</h3>
+          <p>目前部分店铺图产品像直接贴在背景上，建议统一重绘瓶身左右 8%–10% 窄菲涅尔冷蓝反光与冷调投影，拉齐棚拍真实度。</p>
         </div>
       </div>
 
-      <div class="closing reveal">
+      <div class="store-refs reveal">
+        <div class="store-refs-title">现行官店样本 · 实图对照（点击放大）</div>
+        <div class="store-ref-item" onclick="openLightbox('assets/store_ref_1.jpg')">
+          <img src="assets/store_ref_1.jpg" alt="官店样本1">
+          <span>分子偏小 / 膏体偏暖黄</span>
+        </div>
+        <div class="store-ref-item" onclick="openLightbox('assets/store_ref_2.jpg')">
+          <img src="assets/store_ref_2.jpg" alt="官店样本2">
+          <span>角标密集 / 产品贴纸感</span>
+        </div>
+      </div>
+
+      <div class="closing-box reveal">
         <div>
-          <h3>以上是我对露得清这套 KV 的全部思考，交出两版图，也是想完整展示我从“稳妥执行”到“创意破局”的处理能力。</h3>
-          <p style="margin-top:16px;">期待有机会加入水羊国际设计团队，当面聊聊这套图的更多细节。</p>
+          <div class="c-tag">DESIGNER STATEMENT · 李腾龙</div>
+          <h3>以策略做视觉引导<br>用工艺守商业质感</h3>
+          <p>
+            优秀的大牌视觉不在于堆砌特效，而在于用克制的符号把核心卖点讲透，并在每一处高光、投影与排版层级中守住品牌调性。
+          </p>
+          <p>
+            期待在下一轮面试中，与 S'YOUNG 设计团队当面交流更多细节。
+          </p>
         </div>
         <div class="closing-meta">
+          <div><label>应聘品牌/公司</label><strong>S'YOUNG 水羊国际</strong></div>
+          <div><label>应聘岗位</label><strong>平面设计师（A222806）</strong></div>
           <div><label>候选人</label><strong>李腾龙</strong></div>
-          <div><label>应聘岗位</label><strong>平面设计师 · 水羊国际 A222806</strong></div>
-          <div><label>交付主图</label><strong>方案 A + 方案 B（各 1200×2400 px）</strong></div>
-          <div><label>交付日期</label><strong>2026 / 12</strong></div>
+          <div><label>交付规格</label><strong>A+B 双版 · 1200×2400 px</strong></div>
         </div>
       </div>
     </div>
@@ -526,18 +571,18 @@
     entries.forEach(en => {
       if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
     });
-  }, { threshold: 0.1 });
+  }, { threshold: 0.08 });
   document.querySelectorAll('.reveal').forEach(el => io.observe(el));
 
   const bar = document.getElementById('scrollBar');
-  const secs = ['overview', 'plans', 'process', 'ai'].map(id => ({
+  const secs = ['cover', 'research', 'strategy', 'craft', 'ai', 'storefront'].map(id => ({
     id, el: document.getElementById(id), a: document.querySelector(`.nav-links a[href="#${id}"]`)
   }));
   window.addEventListener('scroll', () => {
     const y = window.scrollY;
     const h = document.documentElement.scrollHeight - window.innerHeight;
     bar.style.width = h > 0 ? `${Math.min(100, (y / h) * 100)}%` : '0%';
-    let cur = 'overview';
+    let cur = 'cover';
     secs.forEach(s => { if (s.el && y >= s.el.offsetTop - 160) cur = s.id; });
     secs.forEach(s => { if (s.a) s.a.classList.toggle('active', s.id === cur); });
   }, { passive: true });
