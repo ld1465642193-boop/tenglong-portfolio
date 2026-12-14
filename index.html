@@ -4,7 +4,78 @@
 <script>if(/[?&]print/.test(location.search)){document.documentElement.classList.add('print-mode');}</script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>李腾龙 · 设计主管 · 视觉作品集</title>
+<title>李腾龙 · 电商设计主管作品集 2026</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23C8302E'/%3E%3Ctext x='16' y='22' font-size='16' text-anchor='middle' fill='white' font-family='serif'%3E龙%3C/text%3E%3C/svg%3E">
+<meta name="description" content="以 AI 工作流与体系化管理，重塑电商设计团队商业效能。直接管理17人（含外协20人+）· 跨3个设计中心 · 主导17个品牌视觉升级。">
+<meta property="og:type" content="website">
+<meta property="og:title" content="李腾龙 · 电商设计主管作品集 2026">
+<meta property="og:description" content="核心骨干流失率 60%→0 ｜ 跨部门运营满意度 95 分 ｜ 综合设计人力成本 -25%。">
+<meta property="og:image" content="https://ld1465642193-boop.github.io/tenglong-portfolio/assets_v3/og-cover.jpg">
+<meta property="og:url" content="https://ld1465642193-boop.github.io/tenglong-portfolio/">
+<meta name="twitter:card" content="summary_large_image">
+<style id="v5-patch-css">
+.hero-statement.v5-hero {
+  font-size: clamp(2.1rem, 5.6vw, 6.2rem);
+  line-height: 1.06;
+  letter-spacing: -.025em;
+}
+.v5-sys-wrap {
+  margin-top: clamp(28px, 4vw, 52px);
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  gap: 1px;
+  background: var(--line);
+  border: 1px solid var(--line);
+}
+.v5-sys-box {
+  background: var(--forest-2);
+  padding: clamp(18px, 2.4vw, 32px);
+}
+.v5-sys-tag {
+  font-size: 10px; font-weight: 700; letter-spacing: .18em;
+  text-transform: uppercase; color: var(--lime); margin-bottom: 12px; display: block;
+}
+.v5-sys-box svg { width: 100%; height: auto; display: block; }
+@media (max-width: 960px) {
+  .v5-sys-wrap { grid-template-columns: 1fr; }
+}
+/* 联系弹窗（Lando 黑金极简风） */
+.v5-modal-mask {
+  position: fixed; inset: 0; z-index: 9999;
+  background: rgba(0,0,0,.78); backdrop-filter: blur(8px);
+  display: none; align-items: center; justify-content: center; padding: 20px;
+}
+.v5-modal-mask.open { display: flex; }
+.v5-modal {
+  width: min(440px, 100%); background: #121212; color: var(--cream);
+  border: 1px solid rgba(242,242,238,.16); border-radius: 16px; padding: 28px; position: relative;
+}
+.v5-modal-x {
+  position: absolute; top: 14px; right: 16px; width: 34px; height: 34px;
+  border: 0; background: rgba(255,255,255,.08); color: var(--cream);
+  border-radius: 50%; cursor: pointer; font-size: 18px;
+}
+.v5-modal-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px;
+  padding: 14px 16px; margin-top: 14px; border-radius: 10px;
+  background: #1A1A1A; border: 1px solid rgba(242,242,238,.1);
+}
+.v5-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: 9px 18px; border-radius: 999px; font-size: 13px; font-weight: 700;
+  cursor: pointer; border: 0; text-decoration: none; white-space: nowrap;
+  transition: transform .2s, opacity .2s;
+}
+.v5-btn-red { background: var(--lime); color: #fff; }
+.v5-btn-line { background: transparent; color: var(--cream); border: 1px solid rgba(242,242,238,.3); }
+.v5-btn:hover { transform: translateY(-1px); opacity: .92; }
+.v5-toast {
+  position: fixed; left: 50%; bottom: 34px; transform: translateX(-50%);
+  background: var(--lime); color: #fff; padding: 10px 22px; border-radius: 999px;
+  font-size: 13.5px; font-weight: 600; z-index: 10001; opacity: 0; pointer-events: none; transition: opacity .25s;
+}
+.v5-toast.show { opacity: 1; }
+</style>
 <noscript><style>
 /* P0-3 审计修复：脚本失效时解除 CSS 级隐藏，保证全站可读（无动效） */
 .ch{opacity:1!important;transform:none!important}
@@ -2440,7 +2511,7 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
     <em>LI TENGLONG</em>
   </a>
   <div class="nav-right">
-    <a href="#contact" class="pill">联系我 →</a>
+    <button type="button" class="pill" id="contactBtn" data-v5-contact style="cursor:pointer;border:0">联系我 →</button>
     <button class="menu-btn" id="menuBtn" aria-label="菜单"><i></i></button>
   </div>
 </header>
@@ -2455,17 +2526,16 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
   <div class="hero-inner">
 
     <div class="hero-meta">
-      <span>Visual Portfolio — 2026</span>
-      <span>Changsha · CN</span>
+      <span>VISUAL PORTFOLIO</span>
+      <span>PORTFOLIO · 2026</span>
     </div>
 
-    <h1 class="hero-statement" id="heroTitle">
-      <span class="line">用 AI 与方法论</span>
-      <span class="line indent">撬动<em>散沙团队</em></span>
-      <span class="line">成为效率标杆</span>
+    <h1 class="hero-statement v5-hero" id="heroTitle">
+      <span class="line">以 <em>AI 工作流</em>与体系化管理</span>
+      <span class="line indent">重塑电商设计团队<em>商业效能</em></span>
     </h1>
 
-    <!-- 岗位定位条：让 HR 3 秒内知道「你是谁 · 能解决什么」 -->
+    <!-- 岗位定位条 -->
     <div class="hero-role">
       <span class="hr-tag">电商设计主管</span>
       <span class="hr-sep">/</span>
@@ -2473,7 +2543,7 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
       <span class="hr-sep">/</span>
       <span class="hr-item"><b>3</b> 年带团队</span>
       <span class="hr-sep">/</span>
-      <span class="hr-item">管过 <b>20</b> 人+ · 跨 <b>3</b> 个设计中心</span>
+      <span class="hr-item">直接管理 <b>17</b> 人（含外协 <b>20</b> 人+）· 跨 <b>3</b> 个设计中心</span>
       <span class="hr-sep">/</span>
       <span class="hr-item">主导 <b>17</b> 个品牌视觉升级</span>
     </div>
@@ -2481,18 +2551,18 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
     <div class="hero-foot">
       <div class="hf">
         <b>60<em>%</em>→0</b>
-        <small>核心骨干流失</small>
-        <p>接手当月 1 周稳局</p>
+        <small>核心骨干流失率归零</small>
+        <p>重构核算打版与晋升梯队 · 接手满 1 年零流失</p>
       </div>
       <div class="hf">
         <b>95<em>分</em></b>
-        <small>运营满意度</small>
-        <p>部门负责人评分 · 高层核实</p>
+        <small>跨部门运营满意度</small>
+        <p>推行设计运营高效协作 SOP · 部门负责人实名评分</p>
       </div>
       <div class="hf">
         <b>−25<em>%</em></b>
-        <small>设计成本</small>
-        <p>人力口径 · 对比上季度</p>
+        <small>综合设计人力成本</small>
+        <p>AI 工作流工业化落地 + 标准化模板库 · 对比上季度</p>
       </div>
     </div>
 
@@ -2627,9 +2697,9 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
     <div class="ability-grid">
       <div class="ability reveal">
         <div class="ab-no">01</div>
-        <h3>临危受命 · 稳定团队</h3>
-        <div class="ab-line"><span>动作</span><span>2025.02 接手离职率 60%、运营满意度全公司最低的团队。1 周内全员面谈 + 运营对接会，锁定 3 大堵点当月稳局。</span></div>
-        <div class="ab-line"><span>结果</span><span>6 名拟离职全部留下、<strong>核心骨干 0 流失</strong>；满意度垫底 → <strong>95 分</strong>。</span></div>
+        <h3>直接管理 17 人 · 临危稳局</h3>
+        <div class="ab-line"><span>动作</span><span>直接管理 <strong>17 人核心设计团队</strong>（叠加外协共 20 人+）。接手离职率 60% 团队，1 周全员面谈 + 运营对接会锁定 3 大堵点。</span></div>
+        <div class="ab-line"><span>结果</span><span>6 名拟离职全部留下、<strong>核心骨干 0 流失</strong>；跨部门运营满意度由垫底跃升至 <strong>95 分</strong>。</span></div>
       </div>
 
       <div class="ability reveal reveal-d1">
@@ -2651,6 +2721,62 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
         <h3>AI 落地</h3>
         <div class="ab-line"><span>动作</span><span>2025.05 获部门 AI 竞赛第一名；主编 <strong>87 页</strong>《AI 训练问题解决方案手册》（42 类问题闭环）；推动 SD / MJ / 自研插件 / 豆包 / 即梦。</span></div>
         <div class="ab-line"><span>结果</span><span>AI 使用率 <strong>0→75%</strong>、建模需求 <strong>−40%</strong>、设计成本 <strong>−75%</strong>。</span></div>
+      </div>
+    </div>
+    <!-- 黑金同源：主管级核算打版 SOP × 三/五/八中心架构 × 17人梯队（5/8/4） -->
+    <div class="v5-sys-wrap reveal">
+      <div class="v5-sys-box">
+        <span class="v5-sys-tag">WORKFLOW SOP · 核算打版 × 跨部门运营高效协作（主管双卡点把关）</span>
+        <svg viewBox="0 0 860 280" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+          <defs><marker id="v5ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L9 5L0 9z" fill="#C8302E"/></marker></defs>
+          <g transform="translate(8,10)"><rect width="188" height="92" rx="10" fill="#161616" stroke="rgba(242,242,238,.14)"/><text x="16" y="34" font-size="15.5" font-weight="700" fill="#F2F2EE">01 运营提需求</text><text x="16" y="60" font-size="12.5" fill="rgba(242,242,238,.62)">五要素模板 · P5/P4/P3分级</text></g>
+          <g transform="translate(226,10)"><rect width="188" height="92" rx="10" fill="#161616" stroke="rgba(242,242,238,.14)"/><text x="16" y="34" font-size="15.5" font-weight="700" fill="#F2F2EE">02 运营负责人审核</text><text x="16" y="60" font-size="12.5" fill="rgba(242,242,238,.62)">过滤模糊需求 · 卖点前置</text></g>
+          <g transform="translate(444,6)"><rect width="198" height="100" rx="10" fill="#C8302E"/><text x="16" y="36" font-size="16.5" font-weight="700" fill="#FFF">03 主管核算打版 ★</text><text x="16" y="62" font-size="12.5" fill="#F2F2EE">标准工时核算 · 多维表排单</text><text x="16" y="82" font-size="11.5" fill="rgba(255,255,255,.82)">响应时长缩短 50%</text></g>
+          <g transform="translate(672,10)"><rect width="180" height="92" rx="10" fill="#161616" stroke="rgba(242,242,238,.14)"/><text x="16" y="34" font-size="15.5" font-weight="700" fill="#F2F2EE">04 DEMO 对齐</text><text x="16" y="60" font-size="12.5" fill="rgba(242,242,238,.62)">新品前3屏先行打版确认</text></g>
+          <rect x="40" y="122" width="780" height="32" rx="16" fill="#141414" stroke="rgba(200,48,46,.35)"/>
+          <text x="430" y="143" text-anchor="middle" font-size="12.5" fill="#F2F2EE">每日 10:00 看板同步 ｜ 未分配 ➔ 未开始 ➔ 已开始 ➔ 已初稿 ➔ 已终稿（插单须运营负责人 + 设计主管双签）</text>
+          <g transform="translate(672,174)"><rect width="180" height="92" rx="10" fill="#161616" stroke="rgba(242,242,238,.14)"/><text x="16" y="34" font-size="15.5" font-weight="700" fill="#F2F2EE">05 AI 赋能初稿</text><text x="16" y="60" font-size="12.5" fill="rgba(242,242,238,.62)">AI生图 + PS插件溶图自检</text></g>
+          <g transform="translate(444,170)"><rect width="198" height="100" rx="10" fill="#1E1212" stroke="#C8302E" stroke-width="2"/><text x="16" y="36" font-size="16.5" font-weight="700" fill="#C8302E">06 主管质量终审 ★</text><text x="16" y="62" font-size="12.5" fill="#F2F2EE">品牌规范 2.0 与转化把关</text><text x="16" y="82" font-size="11.5" fill="rgba(242,242,238,.65)">拦截低质与卖点跑偏</text></g>
+          <g transform="translate(226,174)"><rect width="188" height="92" rx="10" fill="#161616" stroke="rgba(242,242,238,.14)"/><text x="16" y="34" font-size="15.5" font-weight="700" fill="#F2F2EE">07 运营审核反馈</text><text x="16" y="60" font-size="12.5" fill="#C8302E" font-weight="700">一次通过率 40% → 70%</text></g>
+          <g transform="translate(8,174)"><rect width="188" height="92" rx="10" fill="#161616" stroke="rgba(242,242,238,.14)"/><text x="16" y="34" font-size="15.5" font-weight="700" fill="#F2F2EE">08 终审入库复用</text><text x="16" y="60" font-size="12.5" fill="rgba(242,242,238,.62)">标准命名沉淀 NAS 素材库</text></g>
+          <g stroke="#C8302E" stroke-width="2" fill="none" marker-end="url(#v5ar)">
+            <path d="M199 56H221"/><path d="M417 56H439"/><path d="M645 56H667"/><path d="M762 105V168"/>
+            <path d="M669 220H647"/><path d="M441 220H419"/><path d="M223 220H201"/>
+          </g>
+        </svg>
+      </div>
+      <div class="v5-sys-box">
+        <span class="v5-sys-tag">ORGANIZATION · 跨三大运营中心 × 17人核心梯队结构</span>
+        <svg viewBox="0 0 560 280" font-family="PingFang SC,Microsoft YaHei,sans-serif">
+          <!-- 左：三大中心对接 -->
+          <text x="10" y="24" font-size="13" font-weight="700" fill="#F2F2EE">跨 3 大业务中心协同</text>
+          <rect x="10" y="38" width="235" height="66" rx="8" fill="#161616" stroke="rgba(242,242,238,.14)"/>
+          <text x="24" y="64" font-size="14" font-weight="700" fill="#F2F2EE">运营三中心（综合类目）</text>
+          <text x="24" y="86" font-size="12" fill="rgba(242,242,238,.6)">标准化组件输出 · 高效排期响应</text>
+
+          <rect x="10" y="116" width="235" height="66" rx="8" fill="#161616" stroke="rgba(242,242,238,.14)"/>
+          <text x="24" y="142" font-size="14" font-weight="700" fill="#F2F2EE">运营五中心（效率型 · 113%）</text>
+          <text x="24" y="164" font-size="12" fill="rgba(242,242,238,.6)">月均700-900车图 · 百年医仁等</text>
+
+          <rect x="10" y="194" width="235" height="72" rx="8" fill="#1E1212" stroke="#C8302E"/>
+          <text x="24" y="220" font-size="14" font-weight="700" fill="#C8302E">运营八中心（品牌型 · 106%）</text>
+          <text x="24" y="244" font-size="12" fill="#F2F2EE">膏遗 / 经养方 / 香港制药堂溢价</text>
+
+          <!-- 右：17人梯队（试用期5 + P5 8 + P6 4） -->
+          <text x="280" y="24" font-size="13" font-weight="700" fill="#F2F2EE">直接管理 17 人职级梯队</text>
+          <line x1="280" y1="236" x2="545" y2="236" stroke="rgba(242,242,238,.25)"/>
+          <rect x="296" y="136" width="62" height="100" rx="6" fill="#2A2A2A"/>
+          <text x="327" y="124" text-anchor="middle" font-size="18" font-weight="700" fill="#F2F2EE">5人</text>
+          <text x="327" y="258" text-anchor="middle" font-size="12.5" fill="rgba(242,242,238,.68)">试用期</text>
+
+          <rect x="382" y="76" width="62" height="160" rx="6" fill="#F2F2EE"/>
+          <text x="413" y="64" text-anchor="middle" font-size="19" font-weight="700" fill="#F2F2EE">8人</text>
+          <text x="413" y="258" text-anchor="middle" font-size="12.5" font-weight="700" fill="#F2F2EE">P5 主力层</text>
+
+          <rect x="468" y="152" width="62" height="84" rx="6" fill="#C8302E"/>
+          <text x="499" y="140" text-anchor="middle" font-size="18" font-weight="700" fill="#C8302E">4人</text>
+          <text x="499" y="258" text-anchor="middle" font-size="12.5" font-weight="700" fill="#C8302E">P6 核心骨干</text>
+        </svg>
       </div>
     </div>
   </div>
@@ -3524,9 +3650,13 @@ body.theme-cream{--forest:#0E0E0E;--forest-2:#141414;--forest-3:#1A1A1A}
     </h2>
 
     <div class="contact-grid reveal">
-      <div class="contact-cell"><small>Phone</small><b>18273145910</b></div>
+      <div class="contact-cell"><small>Phone / WeChat</small><b>18273145910</b></div>
       <div class="contact-cell"><small>Email</small><b>1465642193@qq.com</b></div>
-      <div class="contact-cell"><small>Position</small><b>设计主管 </b></div>
+      <div class="contact-cell"><small>Position</small><b>电商设计主管</b></div>
+    </div>
+    <div class="reveal" style="display:flex;gap:12px;flex-wrap:wrap;margin-top:24px">
+      <button type="button" class="v5-btn v5-btn-red" data-v5-contact>复制手机号 / 下载简历 →</button>
+      <a class="v5-btn v5-btn-line" href="assets_v3/简历-李腾龙-设计主管-2026.pdf" download="简历-李腾龙-设计主管-2026.pdf">直接下载求职简历 PDF</a>
     </div>
 
     <div class="end-foot">
@@ -5354,238 +5484,46 @@ document.querySelectorAll('.wtab').forEach(btn => {
 
 })();
 </script>
+
+<div class="v5-modal-mask" id="contactMask" role="dialog" aria-modal="true" aria-label="联系李腾龙">
+  <div class="v5-modal">
+    <button type="button" class="v5-modal-x" id="v5CloseModal" aria-label="关闭">✕</button>
+    <div style="font-size:10px;letter-spacing:.2em;color:var(--lime);font-weight:700">PORTFOLIO · 2026</div>
+    <h3 style="font-size:22px;margin:6px 0 4px">联系李腾龙</h3>
+    <p style="font-size:13px;color:var(--fog)">电商设计主管 · 直接管理 17 人 · 主导 17 个品牌视觉升级</p>
+    <div class="v5-modal-row">
+      <div><span style="font-size:11px;color:var(--fog-2);display:block">手机 / 微信同号</span><strong style="font-size:18px;letter-spacing:.04em">182 7314 5910</strong></div>
+      <button type="button" class="v5-btn v5-btn-red" id="copyPhone">一键复制</button>
+    </div>
+    <div class="v5-modal-row">
+      <div><span style="font-size:11px;color:var(--fog-2);display:block">个人求职简历</span><strong style="font-size:14px">简历-李腾龙-设计主管-2026.pdf</strong></div>
+      <a class="v5-btn v5-btn-line" id="dlResume" href="assets_v3/简历-李腾龙-设计主管-2026.pdf" download="简历-李腾龙-设计主管-2026.pdf">下载 PDF</a>
+    </div>
+  </div>
+</div>
+<div class="v5-toast" id="v5Toast"></div>
+<script>
+(function(){
+  const mask = document.getElementById('contactMask');
+  const toast = document.getElementById('v5Toast');
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    setTimeout(() => toast.classList.remove('show'), 2000);
+  }
+  document.querySelectorAll('[data-v5-contact]').forEach(btn => {
+    btn.addEventListener('click', () => mask.classList.add('open'));
+  });
+  document.getElementById('v5CloseModal').addEventListener('click', () => mask.classList.remove('open'));
+  mask.addEventListener('click', e => { if (e.target === mask) mask.classList.remove('open'); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') mask.classList.remove('open'); });
+  document.getElementById('copyPhone').addEventListener('click', async () => {
+    const v = '18273145910';
+    try { await navigator.clipboard.writeText(v); } catch (_) {
+      const t = document.createElement('textarea'); t.value = v; document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove();
+    }
+    showToast('手机号已复制：182 7314 5910');
+  });
+})();
+</script>
 </body>
-
-<!--
-================================================================================
-  方案C3 · 滚动驱动分层深度 —— 修改说明
-  版本：vC3-1 ｜ 日期：2026-11-17 ｜ 基线：作品集_基础版_2026-11-17_确认版
-================================================================================
-
-【一、每个板块的图层编组（背景 / 图片 / 文字各用什么位移）】
-
-  ┌─────────────┬──────────────┬───────────────────────────────────────────────┬─────────┐
-  │ 板块         │ 图层数        │ 各层位移                                        │ 触发区间 │
-  ├─────────────┼──────────────┼───────────────────────────────────────────────┼─────────┤
-  │ C3-1        │ 3 层          │ L1 背景=.cs-hero 本身  yPercent  0 → -8（全程）  │ top bottom
-  │ 案例封面     │              │ L2 图片=.cs-hero-img   yPercent  0 → +10        │  → bottom top
-  │ .cs-hero    │              │      + clip inset(8%) → 0                       │
-  │             │              │      + scale 1.04 → 1                           │
-  │             │              │      + img 内层 yPercent -6 → +6                │
-  │             │              │ L3 信息=.cs-hero-info  yPercent +20 → 0          │ top 80% → top 30%
-  │             │              │      + opacity 0 → 1（时间轴 60% 处开始）        │
-  ├─────────────┼──────────────┼───────────────────────────────────────────────┼─────────┤
-  │ C3-2        │ 3 层（对向）   │ 奇数行「近景·快」：容器 yPercent +15 → -5        │ top 82% → top 40%
-  │ 步骤图       │              │                img 内层 -4 → +4                 │
-  │ .step-row   │              │ 偶数行「远景·慢」：容器 yPercent -10 → +10       │
-  │             │              │                img 内层 +4 → -4（反向）          │
-  │             │              │ 文字 h4：yPercent +30 → 0，opacity 0 → 1        │
-  │             │              │       （时间轴 0 → 40% 就位，文先到、图后稳）     │
-  ├─────────────┼──────────────┼───────────────────────────────────────────────┼─────────┤
-  │ C3-3        │ 3 层（反向）   │ 奇数屏：文本 yPercent +12 → 0                    │ top 84% → top 45%
-  │ 文档区       │              │        图片 yPercent -12 → 0                    │
-  │ .doc-screen │              │        + clip inset(0 0 100% 0) → 0（从底裁掉）  │
-  │             │              │        + img 内层 -5 → +5                       │
-  │             │              │ 偶数屏：文本 -12 → 0，图片 +12 → 0              │
-  │             │              │        + clip inset(100% 0 0 0) → 0（从顶裁掉）  │
-  │             │              │        + img 内层 +5 → -5                       │
-  ├─────────────┼──────────────┼───────────────────────────────────────────────┼─────────┤
-  │ C3-4        │ 2 层（轨道）   │ 轨道 .h-track       x 0 → -(scrollWidth-vw+100) │ top top
-  │ 推广素材     │              │ 卡片项（焦点驱动）：                             │  → +=scrollDist
-  │             │              │   聚焦 scale 1  opacity 1                       │  （pin + snap）
-  │             │              │   非焦点 scale 0.92  opacity 0.55               │
-  │             │              │ img 内层呼吸 yPercent -3 → +3（幅度极小）        │
-  ├─────────────┼──────────────┼───────────────────────────────────────────────┼─────────┤
-  │ C3-5        │ 2 层          │ .mega 逐字遮罩  yPercent 100 → 0，stagger 0.05  │ top 72% → top 35%
-  │ 结尾         │              │ .contact-cell  y 20 → 0，opacity 0 → 1          │ top 88% → top 58%
-  │ .end-panel  │              │                 stagger 0.08                   │
-  │             │              │ 不设 pin                                       │
-  ├─────────────┼──────────────┼───────────────────────────────────────────────┼─────────┤
-  │ C3-6        │ 全站          │ 速度 skew ±1deg（移动端 ±0.5deg）               │ lenis velocity
-  │             │              │ 作用：.cs-hero-img / .sr-img / .ds-img / .h-track > * │
-  └─────────────┴──────────────┴───────────────────────────────────────────────┴─────────┘
-
-  零重复核对：
-    封面 = 背景-图片-信息 三层，速度 0/-8/+10/+20
-    步骤 = 近景快 / 远景慢 对向，内层视差反向
-    文档 = 文字图片反向交错 + 奇偶方向反转 + 上/下两种裁切方向
-    推广 = 水平轨道 + 焦点缩放（唯一带 pin 与 snap 的板块）
-    结尾 = 逐字遮罩 + 信息格错峰（无图片层）
-  → 五个板块的「图层数量 + 移动方向」组合两两不同 ✓
-
-【二、gsap.set() 与 gsap.to() 的调用位置】
-
-  三步法（禁止 gsap.from()，代码区实测 0 处）：
-
-  第 1 步 gsap.set() 设置初始状态 —— 共 14 处
-    · cs-hero：       gsap.set(hero, { yPercent: 0 })
-    · cs-hero-img：   gsap.set(imgBox, { yPercent: 0, clipPath: 'inset(8% 8% 8% 8%)', scale: 1.04 })
-    · cs-hero-img img:gsap.set(img, { yPercent: -6 })
-    · cs-hero-info：  gsap.set(info, { yPercent: 20, opacity: 0 })
-    · sr-img：        gsap.set(srImg, { yPercent: fromY })     （奇数 15 / 偶数 -10）
-    · sr-img img：    gsap.set(img, { yPercent: imgFrom })     （奇数 -4 / 偶数 4）
-    · step-row h4：   gsap.set(h4, { yPercent: 30, opacity: 0 })
-    · doc 文本列：     gsap.set(textCol, { yPercent: textFrom, opacity: 0 })
-    · ds-img：        gsap.set(dsImg, { yPercent: imgFrom, clipPath: clipFrom })
-    · ds-img img：    gsap.set(img, { yPercent: innerFrom })
-    · 轨道卡片：       gsap.set(it, { scale: …, opacity: … })
-    · 卡片 img：       gsap.set(im, { yPercent: -3 })
-    · mega 字符：      gsap.set(chars, { yPercent: 100, opacity: 0 })
-    · contact-cell：  gsap.set(cells, { y: 20, opacity: 0 })
-    · .reveal：       gsap.set(els, { opacity: 0, y: 22 })
-
-  第 2 步 gsap.to() 播放到终态
-    · L1 背景层：     独立 gsap.to(hero, { yPercent: -8, scrub 0.8 })
-    · L2+L3：        gsap.timeline({ scrollTrigger }) 内 3 个 .to
-    · 步骤图：        gsap.timeline({ scrollTrigger }) 内 3 个 .to
-    · 文档区：        gsap.timeline({ scrollTrigger }) 内 3 个 .to
-    · 推广轨道：      gsap.to(trackEl, { x, scrollTrigger: { pin, snap, onUpdate } })
-    · 卡片呼吸：      gsap.to(im, { yPercent: 3, scrub 0.8 })
-    · 结尾字符：      gsap.to(chars, { yPercent: 0, stagger 0.05, scrub 0.8 })
-    · 信息格：        gsap.to(cells, { y: 0, stagger 0.08, scrub 0.8 })
-    · .reveal：      ScrollTrigger.batch({ once: true, onEnter: gsap.to(...) })
-
-  第 3 步 ScrollTrigger.refresh() —— 见下一节
-
-【三、ScrollTrigger.refresh() 与 sort() 的调用点】
-
-  1. 初始化时（图片检测之后）
-       if (alreadyComplete > 0) ScrollTrigger.refresh();
-
-  2. 每张未加载完成的图片
-       img.addEventListener('load',  scheduleRefresh, { once: true });
-       img.addEventListener('error', scheduleRefresh, { once: true });
-       （rAF 合并，避免 68 张图同时完成触发 68 次重算）
-
-  3. 轨道卡片图片单独 onload
-       im.addEventListener('load', () => ScrollTrigger.refresh(), { once: true });
-       —— track.scrollWidth 依赖图片真实宽度，必须重算
-
-  4. 【pin 创建之后】—— 关键
-       if (needSort) {
-         ScrollTrigger.sort();      ← 先排序，修正创建顺序
-         ScrollTrigger.refresh();   ← 再刷新坐标
-       }
-       pin 会插入 .pin-spacer 包装层并改变后续元素位置，
-       若不 sort 会出现「下方板块触发坐标整体偏移」
-
-  5. window load 事件
-       window.addEventListener('load', () => {
-         ScrollTrigger.sort();
-         ScrollTrigger.refresh();
-       });
-
-  6. 延迟兜底 1400ms（同样 sort → refresh）
-
-  7. resize（260ms 防抖，同样 sort → refresh）
-
-  8. 调试入口
-       window.__C3_MOTION__.refresh()        手动 sort + refresh
-       window.__C3_MOTION__.imagesComplete / imagesTotal
-       window.__C3_MOTION__.reduced          是否减少动效
-
-【四、如果某个板块的文字在滚动中抖动，第一件要检查的事】
-
-  按顺序排查：
-
-  第 1 步（最可能）：文字的 yPercent 是否和图片的 yPercent
-                    用了同一个 ScrollTrigger 的 onUpdate，而没有做独立分层
-    - 本方案的做法：文字与图片放在同一条 timeline 里，但作为
-      **独立的 tween 位置**（tl.to(text, {...}, 0) 与 tl.to(img, {...}, 0)），
-      GSAP 会分别插值，不会互相干扰。
-    - 反面写法（会导致抖动）：
-        ScrollTrigger.create({
-          onUpdate: self => {
-            textEl.style.transform = `translateY(${self.progress * 100}px)`;
-            imgEl.style.transform  = `translateY(${self.progress * 60}px)`;
-          }
-        });
-      —— 在 onUpdate 里手写 transform 会与 GSAP 自身的 tween
-         抢同一个属性，且未经过 GSAP 的缓动/合成层管理，必然抖动。
-    - 检查方式：控制台执行
-        gsap.getTweensOf(document.querySelector('.doc-screen').children[0])
-      正常应有 1 个 tween；若为 0 说明是手写 style 而非 GSAP 管理。
-
-  第 2 步：scrub 是否用了数字而非 true
-    - scrub: true 会让动画严格 1:1 绑定滚动位置，
-      在 Lenis 平滑滚动下会产生「每帧重算 → 亚像素抖动」；
-      数字（本方案统一 0.8）会给一个追赶延迟，视觉更平滑。
-    - 检查方式：搜索代码中的 scrub —— 应全部为 0.8，无 true。
-
-  第 3 步：文字层是否被子元素的 transform 再次影响
-    - 若文字容器内部又有 .ch / .mask-inner 等被单独 transform 的子元素，
-      父子同时位移会产生叠加抖动。
-    - 本方案：文档区文本列只对列本身做 yPercent，
-      其内部 <p> 不做任何 transform。
-
-  第 4 步：是否有 ease 不是 "none" 的 scrub tween
-    - scrub tween 必须 ease: "none"，否则滚动位置与动画进度
-      非线性对应，看起来就是「顿挫」。
-    - 检查方式：确认所有 scrub 驱动的 gsap.to 都写了 ease: 'none'。
-
-  第 5 步：pin 的创建顺序是否导致 sort 失效
-    - 若 start 坐标出现倒序（下方板块的 start 小于上方板块），
-      说明 sort 未生效，需在 refresh 前显式调用 ScrollTrigger.sort()。
-
-  第 6 步：Lenis 是否与 gsap.ticker 双循环
-    - 必须 autoRaf: false，且只由 gsap.ticker 驱动 lenis.raf()。
-      双循环会导致每帧两次滚动更新 → 肉眼可见的抖动。
-
-【五、绝对约束遵守情况】
-
-  未引入 Three.js / WebGL / Canvas / 任何 npm 框架 ✓
-  所有新增 CSS 与 JS 全部内联（无外部 CSS，仅 3 个 CDN JS）✓
-  只操作 transform / opacity / clip-path ✓
-    ✗ width ✗ height ✗ top ✗ left ✗ margin ✗ padding
-    ✗ filter ✗ backdrop-filter ✗ box-shadow
-  三步法（gsap.set → gsap.to），代码区 gsap.from 0 处 ✓
-  所有图片 onload 后 refresh，img.complete 的初始化时 refresh ✓
-  pin 创建后调用 ScrollTrigger.sort() ✓
-  scrub 全部为 0.8（数字），无 scrub: true ✓
-  所有 scrub tween 均 ease: "none" ✓
-  gsap.ticker.lagSmoothing(0) 保留 ✓
-  已实现 prefers-reduced-motion: reduce 降级（duration 0 + scrub false）✓
-
-【六、禁止清单遵守情况】
-
-  ✅ 无两个板块使用相同的「图层数量 + 移动方向组合」（见第一节零重复核对）
-  ✅ 无 gsap.from()
-  ✅ 无 scrub: true
-  ✅ 正文段落（.p-body / .psr-col p / .ds-body）未拆分、未做大幅位移
-     文档区的位移作用对象是「列容器」，而非段落本身
-  ✅ 水平画廊 pin 恰好 1 个（仅推广素材），未超 1 个
-  ✅ 移动端（max-width: 860px）所有分层位移 / pin / 水平轨道
-     包在 gsap.matchMedia('(min-width: 861px)') 内
-     移动端图片直接呈现最终状态
-     只保留结尾遮罩上移（C3-5）与速度 skew（幅度减半 ±0.5deg）
-
-【七、实现细节说明】
-
-  1. C3-2「两图并排」的处理
-     基础版中每个 .step-row 内只有 1 张图（早期版本的两图并排已合并），
-     因此改为「按 step-row 奇偶交替分配近景/远景配方」，
-     相邻两行必然呈现「一快一慢、内视差反向」的对向分层关系，
-     视觉上等价于两图并排时的对向效果。
-
-  2. C3-4 卡片宽度的处理
-     land-three 内只有 3 张卡片。若按 28vw 计算（3×28=84vw）
-     不足一屏，track 无法产生横向位移。
-     因此改用 36vw（3×36=108vw + 2×10px gap），
-     既保留「三张可见但略挤」的观感，又让轨道产生约 10vw + 100px 的位移，
-     使 pin + snap 真正生效。
-
-  3. C3-1 背景层使用 .cs-hero 本身
-     该板块没有独立背景元素，故按说明用 .cs-hero 作为背景层。
-     其 yPercent 绑定在独立的「全程」ScrollTrigger（top bottom → bottom top）上，
-     与图片层/信息层的 80%→30% 区间分开，避免干扰触发测量。
-
-  4. C3-4 的 scale/opacity 由 onUpdate 中的 gsap.set 驱动
-     这是「焦点索引变化时的一次性设置」，不是手写 style.transform，
-     仍受 GSAP 管理；同时它不是 quickTo，符合「滚动决定焦点」的纯粹性。
-
-================================================================================
-  本文件为方案C3，已独立备份。
-  方案A / B / C / D / E / F / G 均已存档，可作为对比基线。
-================================================================================
--->
-</html>
